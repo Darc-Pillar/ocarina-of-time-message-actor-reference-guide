@@ -1,0 +1,175 @@
+================================================================================
+MESSAGE & ACTOR REFERENCE GUIDE (PRELUDE OF LIGHT)
+KAKARIKO VILLAGE, GRAVEYARD & DEATH MOUNTAIN
+================================================================================
+
+DAMPÉ THE GRAVEKEEPER (ALIVE - CHILD ERA) (En_Tk)
+daytime gravedigging tour & interaction
+-5000 : starting gravedigging tour: Welcome to Dampé the Gravekeeper's Heart-Pounding Gravedigging Tour! Pay 10 Rupees and I'll dig wherever you stand!
+-5001 : digging up green rupee: Look what came up! A Green Rupee! That's 1 Rupee!
+-5002 : digging up blue rupee: Look what came up! A Blue Rupee! That's 5 Rupees!
+-5003 : digging up red rupee: Look what came up! A Red Rupee! That's 20 Rupees!
+-5004 : digging up piece of heart reward: Wow! Look what came up! It's a Piece of Heart! Lucky you!
+-5005 : digging up deku seeds / items: Look what came up! Some Deku Seeds!
+nighttime resting in hut
+-5006 : sleeping in hut during off-hours: Be quiet! It's off-hours! I, Dampé the gravekeeper, am in bed! Come back between 18:00 and 21:00 for the Gravedigging Tour!
+grave warning
+-5007 : warning player touching graves: Hey kid! Don't mess around with the graves! The spirits resting here don't like to be disturbed!
+
+DAMPÉ'S GHOST (ADULT ERA) (En_Po_Relay)
+graveyard underground race challenge
+-5008 : greeting player in underground grave chamber: Heh heh heh... You made it all the way down here! I am Dampé! Even in death, I still love a good race!
+-5009 : challenge prompt to follow ghost: Follow me if you can! If you can keep up with me to the goal, I'll give you a fine treasure!
+-500A : race completion reward: Well done! You kept up with me! Here is your reward! Open the chest!
+-500B : dampé's diary inscription: My diary... "Whoever can follow my ghost through the underground winding shaft will receive my treasured item..."
+
+CUCCO LADY / ANJU (En_Niw_Lady)
+child era - lost cuccos sidequest
+-500C : asking player to collect 7 lost cuccos: What should I do!? My Cuccos have all flown away! You, little child, please help me gather my 7 Cuccos!
+-500D : returning partial cuccos: Thank you for bringing back my Cucco! Please find the rest of them!
+-500E : rewarding empty bottle upon returning all 7 cuccos: Wow! You found all 7 of my Cuccos! Thank you so much! Please take this Empty Bottle as a reward!
+-500F : re-talking after returning cuccos: My Cuccos are so happy in their pen! Thank you again!
+adult era - pocket cucco & cojiro trading quest
+-0001 : handing over pocket egg: You borrowed a Pocket Egg! A Pocket Cucco will hatch from it overnight. Be sure to give it back when you are done with it.
+-0002 : receiving hatched pocket cucco & giving cojiro: You returned the Pocket Cucco and got Cojiro in return! Unlike other Cuccos, Cojiro rarely crows.
+-10B2 : explaining cojiro's owner grog: Cojiro usually never crows... But it crowed for you! You must be a nice person! Please take this Odd Mushroom to the potion shop in Kakariko Village!
+-10B4 : reacting if odd mushroom spoils: Oh no! The Odd Mushroom spoiled! Please take another one and hurry!
+
+KAKARIKO VILLAGE ROOFTOP RESIDENT (En_Ani)
+rooftop viewing & heart piece
+-5010 : observing death mountain from rooftop: I can't get down, so all I can do is look at Death Mountain.
+-5011 : giving piece of heart from rooftop: Hey, you came up here! Take this Piece of Heart!
+
+WINDMILL MUSICIAN / GURU-GURU (En_Fu)
+child era - cheerful organ playing
+-5012 : enjoying windmill rotation: Go around! Go around and around and around! What fun! I'm so happy!
+adult era - song of storms lesson
+-5013 : angry at child player who played song of storms 7 years ago: Grrrrrrrrr! I'll never forget what happened on that day, seven years ago! A young kid came in here with an ocarina and played a song that messed up the windmill!
+-00D6 : teaching song of storms melody: You've learned the Song of Storms!
+-5014 : song of storms reaction: Go around, go around, go around... What? It's going way too fast!
+
+CURSED SKULLTULA FAMILY (En_Ssh)
+house of skulltula - spider curse forms
+-0022 : cursed family member screaming: Yeaaarrgh! I'm cursed!!
+-0025 : explaining curse origins: We look like this because of the spider's curse... If every Spider of the Curse in the entire world were destroyed, the curse would be broken.
+-0024 : advising player on hunting skulltulas: Since you've destroyed Spiders of the Curse, the curse is starting to weaken! Hunt at night and check soft soil!
+
+UNCURSED SKULLTULA FAMILY (En_Sth)
+house of skulltula - freed members & rewards
+-005E : 10 tokens reward - adult's wallet: You got an Adult's Wallet! Now you can carry up to 200 Rupees!
+-005C : 20 tokens reward - stone of agony: You got the Stone of Agony! It will rumble near hidden secrets when equipped!
+-005F : 30 tokens reward - giant's wallet: You got a Giant's Wallet! Now you can carry up to 500 Rupees!
+-0061 : 40 tokens reward - 10 bombchus: You got 10 Bombchus! Self-propelled time bombs!
+-004B : 50 tokens reward - piece of heart: You got a Piece of Heart!
+-00F2 : 100 tokens reward - curse broken & infinite huge rupee: Since you've destroyed 100 Spiders of the Curse, the curse on me is broken! Take this Huge Rupee (200 Rupees)! Come back anytime for more!
+-0021 : thanking player for breaking curse: The curse has been broken! Thank you! Here's a reward for you!
+-0023 : promising safety: We'll be careful not to get cursed again!
+
+GRAVEYARD CHILD (En_Cs)
+spooky mask child
+-5015 : imitating dampé in graveyard: I'm Dampé the gravekeeper! Creepy, huh?
+-7011 : reacting to spooky mask: Wow! That mask is scary!
+
+KAKARIKO CARPENTERS & BOSS (En_Daiku_Kakariko)
+child era - kakariko construction
+-5016 : carpenter boss hiring workers for impa's house: I am the boss of the carpenters that Impa hired to improve this village!
+-5017 : carpenter worker 1 (ichiro) complaining about work: All day long, we are working on many construction projects in the village...
+-5018 : carpenter worker 2 (jiro) talking about dampé: Have you seen Dampé, who lives in the graveyard up ahead? He's probably asleep in his hut.
+-5019 : carpenter worker 3 (sabooru) admiring cucco lady: Look at that hard-working person over there. Taking care of Cuccos all day!
+-501A : carpenter worker 4 (shiro) looking for easy money: A job where you can make a lot of money without much effort...
+adult era - gerudo's fortress imprisonment & rescue
+-501B : carpenter boss worrying about workers in gerudo valley: My workers went to Gerudo Valley to join the carpenters, but they haven't returned...
+-501C : carpenter workers rescued in gerudo fortress: Thank you for saving me! Now I can get back to work!
+
+DARUNIA (GORON CHIEF) (En_Du)
+goron city throne room interaction
+-5020 : depressed chief refusing audience: I am Darunia, Chief of the Gorons! I don't need any visitors! The cavern is blocked and my people are starving!
+-5021 : reacting to saria's song melody: What is that song?! It makes my body want to dance!
+-5022 : dancing to saria's song: Oh! What a great tune! I haven't felt this good in a long time!
+-0079 : entrusting goron's bracelet & cavern quest: You're a great person! Take this Goron's Bracelet! Now you can pick up Bomb Flowers to clear Dodongo's Cavern!
+-0081 : bestowing goron's ruby: You've defeated the Dodongos! Take the Goron's Ruby, the Spiritual Stone of Fire!
+-5023 : offering goron hug: How 'bout a big Goron hug, Brother?!
+
+DARUNIA (CUTSCENES & SAGES) (Demo_Du)
+fire temple & chamber of sages
+-5024 : Fire temple boss door meeting: Who's there? Is that you...? You've grown so big! Ganondorf has revived the evil dragon Volvagia! I'm going in alone to stop it!
+-003C : chamber of sages - fire medallion: You received the Fire Medallion! Darunia awakens as a Sage and adds his power to yours!
+-5025 : eternal brotherhood pledge: Don't forget... Now you and I are true Brothers!
+
+GORON CITY RESIDENTS (En_Go)
+death mountain trail gorons
+-5026 : trail entrance goron (0006) explaining dodongo cavern block: I am one of the Gorons, the stone-eating people who live on Death Mountain. Look at that huge boulder over there! It blocks the entrance to the Dodongo's Cavern... If you want to hear more Goron gossip, head up to our city!
+-5027 : trail fairy goron (0002) mentioning mountain summit fairy: They say that a beautiful fairy lives on top of Death Mountain! Don't you want to see her?
+-5028 : trail rolling dream goron (0003) dreaming of bomb flower rolling: I wish I could roll down the mountain like a rock, with a Bomb Flower and... BOOOOOOM! If I could do that with a Bomb Flower, I could become a real man.
+-5029 : bomb flower shade goron (0004) explaining mining plants: I'm standing here to shade the Bomb Flowers from the sun. Those plants growing over there are Bomb Flowers. They are mining plants that grow only on this mountain. If you have the Goron's Bracelet, even a little child like you could easily pick it up with [A].
+
+goron city level 1 residents (food shortage)
+-502A : starving goron (0007) lamenting food shortage: Oh...I'm so hungry... Everyone feels faint from hunger because of the food shortage in this town. We are in danger of extinction! It's all because we can't enter our quarry, the Dodongo's Cavern. We Gorons live on a diet of rocks... Sigh... I want to eat the top sirloin rocks from the Dodongo's Cavern!
+-502B : rope bridge goron (0002) searching for spiritual stone: Hey! It's dangerous for a little child like you to come out here. You might fall down! If I'm not mistaken, you came out here to eat the red stone! Well, too bad! It's not here! What? You're looking for a Spiritual Stone? Big Brother took it away... He shut himself up in his room saying, "I will wait in here for the Royal Family's messenger!"
+
+goron city level 2 residents (hot-rodder goron)
+-502C : hot-rodder goron sign (0000): If you can stop my wild rolling, you might get something great. --Hot Rodder Goron
+-502D : hot-rodder goron (0000) reward upon stopping: All right! I'll give you this in praise of your courage! [Item: Bomb Bag / Big Bomb Bag] Thank you! Let me express my joy with more wild rolling!
+
+goron city level 3 residents (depression & deku stick secret)
+-502E : depressed goron (0008) craving fire from darunia's room: I'm so hungry that I can't think about anything but food! "Spiritual Stone?" That red stone that was lighting up our city? Big Brother Darunia took it away. Then, he shut himself up in his room and won't come out. Since then, it feels like all the lights in the city have gone out... I want you to bring fire from Big Brother's room back here.
+-502F : deku stick goron (000A) sharing stick conservation trick: Oh? We don't get many visitors way up here. Where are you from? The forest? What's a forest? Nothing grows around here besides the Bomb Flowers... Even Deku Sticks are very scarce around here! I know a trick to conserve sticks! If you light a stick on fire, press [A] to put it away before it completely burns! By the way, I hid a stick somewhere... Hehehee...
+
+goron city level 4 residents (darunia's door guard)
+-5030 : door guard goron (0009) standing outside throne room: Big Brother has shut himself up in his room saying, "I will wait in here for the Royal Family's messenger!"
+
+post-dodongo cavern celebration (child era gorons)
+-5031 : grateful gorons (0001 / 0006) admiring link: You are incredible, destroying the Dodongos! Do you mind if I call you Big Brother?
+-5032 : rope bridge goron (0002) asking for lick of stone: Did you get the red stone? Let me get one little lick! No? Nooooo!
+-5033 : trail gorons (1, 3, 4) celebrating cavern reopening: You are incredible, destroying the Dodongos! Do you mind if I call you Big Brother?
+-5034 : goron huggers offering celebration embrace: You did great! How 'bout a big Goron hug, Brother?!
+
+mask reactions (goron city residents)
+-5035 : keaton mask reaction: Chomp chomp chomp... OK, OK, a mask. Do you want to buy some rocks? / WHOA! My heart...started to beat so fast!
+-5036 : general mask reaction (skull/spooky/truth): You shouldn't be so picky about what you eat! Do you eat all your green rocks? If you don't, you won't grow up big and strong! / That's an unpleasant mask... Good-bye.
+
+BIGGORON & LINK THE GORON (En_Go2)
+adult era link the goron (darunia's child) (0001)
+-5037 : rolling goron mistaken identity: How could you do this to me? You, you're Ganondorf's servant! Hear my name and tremble! I am Link! Hero of the Gorons!
+-5038 : recognizing player as legendary link: What? Your name is also Link? Then you must be the legendary Dodongo Buster and Hero, Link! My dad is Darunia... Do you remember him?
+-5039 : explaining fire temple capture: Ganondorf came and locked everyone up in the Fire Temple to feed them to the dragon Volvagia! Try to move the statue inside Dad's room!
+-0050 : bestowing goron tunic: You got a Goron Tunic! This heat-resistant tunic is adult size, so it won't fit a child.
+-503A : post-fire temple joy: Brother Link! Everybody has come back! Dad and you destroyed the dragon together, didn't you! When I grow up, I want to be a strong person like you!
+biggoron (death mountain summit blacksmith) (0002)
+-4000 : complaining of sore eyes on summit: These eyeballs are so delicious! Tonight I will cook fried... Wait! My eyes are itching so bad from the volcanic eruption!
+-0009 : checking broken sword & giving prescription: You checked in the Broken Goron's Sword and received a Prescription! Go see King Zora!
+-4001 : receiving eye drops: Rrrrreally? You brrrrought the eye drops? I'm so rrrrrelieved!
+-000A : handing over claim check: The Biggoron's Sword... You got a Claim Check for it! You can't wait for the sword to be finished!
+-000B : forging biggoron's sword: I maaaade thissss... Trrrrade for claimmm checkkk... That sworrrrd is my finest worrrrk!
+-000C : receiving biggoron's sword: You handed in the Claim Check and got the Biggoron's Sword! This blade was forged by a master smith!
+
+GORONS (CUTSCENES & RESCUE) (Demo_Go)
+fire temple caged gorons rescue
+-503B : caged gorons crying for help: Please... Don't... Eat me... If you eat something like me, you'll get a stomach ache!
+-503C : rescued gorons thanking player: Are you releasing me? Am I free to go? Thank you, Link!!
+-503D : post-temple goron city residents restored: Everybody has come back! It's business as usual!
+
+MEDIGORON (En_Gm)
+goron city level 3 shop
+-503E : child era medigoron prototyping weapon: I'm working on something really cool right now! But I think it's going to take a long time to finish...
+-004B : adult era selling giant's knife: You got the Giant's Knife! Hold it with both hands to attack! It's so long, but it breaks after heavy use!
+
+POTION SHOP GRANNY (En_Ds)
+granny's potion shop
+-503F : trading odd mushroom for odd potion: Oh, a fresh Odd Mushroom! I'll make an Odd Potion out of this! Take it to the forest quickly before it spoils!
+-5040 : selling rare blue potion: If you bring me Odd Mushrooms, I can craft the ultimate Blue Potion for you!
+
+KAKARIKO REGIONAL SHOPKEEPERS (En_Ossan)
+bazaar & potion shopkeepers
+-0092 : selling hylian shield for 80 rupees: Hylian Shield 80 Rupees. This is a big, heavy shield just like the ones Hylian Knights use.
+-008E : selling red potion for 30 rupees: Red Potion 30 Rupees. Drink to recover your life energy.
+
+KAKARIKO SHOOTING GALLERY OWNER (En_Syateki_Man)
+adult era minigame
+-002E : shooting gallery greeting: OKAY!! This is a game for grownups! Hyrule's famous Shooting Gallery! Take aim at the targets!
+
+DEATH MOUNTAIN GATE GUARD (En_Heishi3)
+kakariko gate post
+-2001 : checking zelda's letter: You showed Zelda's Letter! "The bearer of this letter is on a secret quest for me. --Zelda" Wow, this is official!
+-7071 : opening gate to death mountain trail: I'll open the gate for you! Take care on Death Mountain!
+-70C4 : buying keaton mask for child: Hey! That's a Keaton Mask! My child has been begging me for one of those! I'll buy it from you!

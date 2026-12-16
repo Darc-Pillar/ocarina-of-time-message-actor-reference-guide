@@ -1,0 +1,168 @@
+================================================================================
+MASTER MESSAGE & ACTOR REFERENCE GUIDE (PRELUDE OF LIGHT)
+KOKIRI FOREST, DEKU TREE, LOST WOODS
+================================================================================
+
+GREAT DEKU TREE (Bg_Treemouth)
+opening cutscene
+-109D : Opening story cutscene narration start: In the vast, deep forest of Hyrule...Long have I served as the guardian spirit... I am known as the Deku Tree...
+-109E : Cutscene introducing Kokiri children: The children of the forest, the Kokiri, live here with me. Each Kokiri has a guardian fairy.
+-109F : Cutscene introducing child without fairy: However, there is one child who does not have a fairy...
+-1099 : Calling Navi: Navi... Navi, where art thou? Come hither....
+-109A : Instructing Navi to fetch Link: Oh, Navi the fairy... Listen to my words, the words of the Deku Tree... Dost thou sense it? The climate of evil descending upon this realm... Malevolent forces even now are mustering to attack our land of Hyrule... For so long, the Kokiri Forest, the source of life, has stood as a barrier, deterring outsiders and maintaining the order of the world... But...before this tremendous evil power, even my power is as nothing... It seems the time has come for the child without a fairy to begin this journey... The youth whose destiny it is to lead Hyrule to the path of justice and truth... Navi...go now! Find our young friend and guide Link to me... I do not have much time left. Fly, Navi, fly! The fate of the forest, nay, the world, depends upon thee!
+first audience
+-1015 : Approaching Deku Tree meadow: Oh... Navi... Thou hast returned... [Link]... Welcome... Listen carefully to what I, the Deku Tree, am about to tell thee... Thy slumber these past moons must have been restless, and full of nightmares... As the servants of evil gain strength, a vile climate pervades the land and causes nightmares to those sensitive to it... Verily, thou hast felt it... [Link]... The time has come to test thy courage...[goto 1016]
+-1016 : Explaining the curse: I have been cursed... I need you to break the curse with your wisdom and courage. Dost thou have courage enough to undertake this task? Yes No
+-1017 : Accepting Deku Tree dungeon task: Then enter, brave [Link], and thou too, Navi... Navi the fairy... Thou must aid [Link]... And [Link]...When Navi speaks, use [C-Up] to listen well to words of wisdom...
+-1018 : Declining Deku Tree dungeon task: Perhaps you do not yet have confidence in your abilities... Return to the Kokiri Forest to learn the skills of combat... When thou art ready, return here and speak with me by using [Z]...
+dungeon clear & death
+-1024 : Gohma defeated cutscene: Well done, [Link]...
+-1026 : Declining attempt to heal Deku Tree: No, [Link]... Thou must know my time is short...
+-1027 : Explaining Ganondorf's curse: Now...listen carefully... A wicked entity of the desert cast this dreadful curse upon me...
+-107E : Warning of Ganondorf's dark magic: This evil entity ceaselessly uses vile, sorcerous powers in search for the Sacred Realm that is connected to Hyrule... For it is in that Sacred Realm that one will find the divine relic, the Triforce, which contains the essence of the gods...
+creation of hyrule legend
+-107F : Creation legend start: Before time began, before spirits and life existed...
+-1080 : Three Goddesses arrival: Three golden goddesses descended upon the chaos that was Hyrule...
+-1081 : Din intro: Din, the goddess of power...
+-1085 : Din details: With strong flaming arms, cultivated the land and created the red earth.
+-1082 : Nayru intro: Nayru, the goddess of wisdom...
+-1087 : Nayru details: Poured wisdom onto the earth and gave the spirit of law to the world.
+-1083 : Farore intro: Farore, the goddess of courage...
+-1089 : Farore details: With rich soul, produced all life forms who would uphold the law.
+-108A : Goddesses departure: The three great goddesses, their labors completed, departed for the heavens.
+-108B : Triforce creation: And golden sacred triangles remained at the point where the goddesses left the world.
+-108C : Triforce sacred law: Since then, the sacred triangles have become the basis of our world's providence.
+-108D : Sacred Realm entrance: And, the resting place of the triangles has become the Sacred Realm.
+-1029 : Triforce warning: Thou must never allow the desert figure in black armor to lay hands on the sacred Triforce... Thou must never suffer that figure, with an evil heart, to enter the Sacred Realm of legend... That evil entity who cast the death curse upon me and sapped my power... Because of that curse, my end is nigh... Though valiant efforts to break the curse were successful, doomed before starting... Yes, I will pass away soon... But do not grieve for me... I have been able to tell you of these important matters... This is Hyrule's final hope...
+-102A : Entrusting Kokiri's Emerald: The future depends upon thee, [Link]... Thou art courageous... Navi the fairy... Help [Link] to carry out my will... I entreat ye... Navi... Good...bye...
+repeat creation story
+-1091 : Re-listening to creation legend: Thou hast verily demonstrated thy courage... I knew that thou wouldst be able to carry out my wishes...
+-1092 : Repeat prompt: Now, I have yet more to tell ye, wouldst thou listen... Yes No
+
+
+DEKU TREE SPROUT (Obj_Dekujr)
+adult era meadow cutscene
+-1063 : Greeting Adult Link after Forest Temple clear: Hey, have you seen your old friends? None of them recognized you with your grown-up body, did they? That's because the Kokiri never grow up! Even after seven years, they're still kids!
+-1064 : Explaining why Link aged: You must be wondering why only you have grown up! Well, as you might have already guessed, you are not a Kokiri! You are actually a Hylian! I am happy to finally reveal this secret to you!
+-1065 : Revealing Hyrulean Civil War story: Some time ago, before the King of Hyrule unified this country, there was a fierce war in our world. One day, to escape from the fires of the war, a Hylian mother and her baby entered this forbidden forest. The mother was gravely injured... Her only choice was to entrust the child to the Deku Tree, the guardian spirit of the forest. The Deku Tree could sense that this was a child of destiny, whose fate would affect the entire world, so he took the child into the forest. After the mother passed away, the baby was raised as a Kokiri. And now, finally, the day of destiny has come!
+-1066 : Revealing Link's true Hylian heritage: You are a Hylian, and were always bound to leave this forest. And now... You have learned your own destiny... So you know what you must do... That's right... You must save the land of Hyrule! Now, [Link], break the curses on all of the Temples, and return peace to Hyrule!!
+
+
+SARIA (En_Sa / Demo_Sa)
+child era kokiri forest
+-1001 : Greeting Link outside Link's treehouse: Yahoo! Hi, [Link]!
+-1002 : Reacting to Link's fairy: Wow! A fairy!! Finally, a fairy came to you, [Link]![goto 100F]
+-100F : Saria's joy for Link: [sound 6863]Wow! That's great news! I'm so happy for you! Now you're a true Kokiri, [Link]![goto 1010]
+-1010 : Hearing Deku Tree summons: Is that right? The Great Deku Tree has summoned you? It's quite an honor to talk to the Great Deku Tree![goto 1003]
+-1003 : Directing Link to Deku Tree: I'll wait for you here. Get going! Go see the Great Deku Tree!
+fairy bridge farewell
+-1011 : Link leaving Kokiri Forest: Oh, you're leaving...
+-1012 : Eternal friendship promise: But that's OK, because we'll be friends forever... won't we?
+-1013 : Handing Fairy Ocarina to Link: I want you to have this Ocarina... Please take good care of it.
+-1014 : Final words on Fairy Bridge: When you play my Ocarina, I hope you will think of me and come back to the forest to visit.
+sacred forest meadow & ocarina lesson
+-10A8 : Meeting Link at stump: I've been waiting for you, [Link]! This is the Sacred Forest Meadow. It's my secret place...
+-10A9 : Ocarina lesson prompt: Would you like to play the Ocarina with me? Yes Don't do it
+-10AA : Teaching Saria's Song melody: OK, try to follow along with the melody I will play. Are you ready?
+-10AB : Failing or refusing to play along: Huh?! How boring! C'mon! Play along!
+-10AC : Successfully learning Saria's Song: [sound 6863]Great! Great! Please don't forget this song! Do you promise?
+-10AD : Telepathic connection explanation: When you want to hear my voice, play Saria's Song. You can talk with me anytime!
+-10AE : Re-talking at stump: Are you taking good care of my Ocarina?
+chamber of sages
+-106A : Awakening as Forest Sage: Thank you... Because of you, I could awaken as a Sage... I am Saria. The Forest Temple is safe now!
+-106B : Entrusting Forest Medallion: Saria will always be... your friend...
+
+
+MIDO (En_Md)
+blocking deku tree meadow
+-102F : Path block before getting sword & shield: Hey you! "Mr. No Fairy!" What's your business with the Great Deku Tree? Without a fairy, you're not even a real Kokiri!
+-10D0 : Reacting to Link's fairy: What?! You've got a fairy?! Say what? The Great Deku Tree actually summoned you?!
+-1030 : Demanding shield: If you want to pass through here, you should at least equip a sword and a shield!
+-1032 : Explaining where to find sword & shield: You can buy a shield at the shop, but there is only one sword hidden somewhere in Kokiri Forest...
+-1031 : Link returns equipped: What?! Mido won't let you go to see the Great Deku Tree?
+-10C8 : Talking about Mido's attitude: Ohh...That bum! I don't know why he's always so mean to everyone!
+-1034 : Stepping aside to let Link pass: I, the great Mido, will never accept you as one of us! Shoot! How did you get so strong?!
+-1033 : Warning about monsters: If you want to see the Great Deku Tree, you should at least equip a sword and shield!
+-10D2 : Checking equipped gear: Eh, what's that?! Oh, you have a Deku Shield... And what's THAT?! Is that the Kokiri Sword?!
+adult era lost woods
+-108E : Adult Mido blocking Forest Temple path: Hey kid, you did quite well... It looks like you may be gaining some slight skill!
+-108F : Expressing remorse over missing Link: I always believed that Link would come back. Because I know Link... No...You don't know Link!
+-1070 : Learning Saria became a Sage: Oh...I see... Saria won't ever come back... But...I...I made a promise to Saria...
+-1071 : Message for missing Link: Hey, you. If you see Link somewhere, please let Link know... Mido is sorry for what Mido did.
+-106F : Trusting Link: OK... I trust you.
+-1068 : Reminiscing about Link: When I see you... I don't know why, but I remember... Link...
+
+
+KOKIRI VILLAGERS (En_Ko)
+child era forest dialogues
+-1004 : Kokiri near Mido's house picking rocks: [A] by the stone, pick it up! [A] by the stone, pick it up! Mean old Mido...made me pick up the rocks in front of Mido's house.
+-1005 : Kokiri outside Link's house talking about Deku Tree summons: Oh, you have a fairy now?! That's great, [Link]! What? You've been called by the Great Deku Tree? What an honor! The Deku Tree may give you a special gift!
+-1006 : Kokiri wondering about life created by Deku Tree: I wonder if the Great Deku Tree gave life to everything in the forest, I mean in addition to us Kokiri?
+-1007 : Kokiri teaching side-jump and backflip: Hey, let's work on some moves! To jump sideways while [Z] Targeting, press [A] as you move right or left. To do a backflip while [Z] Targeting, hold down on the Control Pad and press [A].
+-1008 : Forest gatekeeper warning not to leave forest: You're not allowed to leave the forest![goto 1009]
+-1009 : Forest gatekeeper explaining danger if Kokiri leave woods: The Great Deku Tree said that if a Kokiri leaves the woods, that Kokiri will die!
+-100A : Kokiri forced by Mido to cut grass at Saria's house: That meanie, Mido, made me cut the grass at Saria's house. Mido told Saria that Mido would do it to look good, but I'm doing all the work![goto 100B]
+-100B : Kokiri asking Link to help cut grass: You and Saria are close friends, so will you help me cut the grass? I'll let you keep anything that you find while cutting it.
+-100C : Kokiri teaching fairy targeting usage: Yes, yes! That's how you use a fairy! It's so great that you finally have a fairy partner! I'll teach you how to talk to people using your fairy![goto 100D]
+-100D : Kokiri explaining distance Z-Targeting: When a fairy flies near a person or thing, press [Z] to look in that direction. If you use [Z] Targeting, you can talk to people from a distance.
+-100E : Kokiri introducing forest learning topics: Oh, a fairy finally came to you! Now you have a lot to learn![goto 1019]
+-1021 : Kokiri asking if Link stayed in forest: Oh, you're OK? You didn't leave the forest after all, did you?
+-1022 : Kokiri explaining cliff rolling maneuver: Did you know that if you hold [Control Pad] forward when jumping off a cliff, rolling upon landing absorbs shock!
+-1023 : Kokiri telling Link Saria is waiting at secret spot: Saria said Saria is waiting at the usual spot.
+-1025 : Kokiri admiring Slingshot aiming controls: You have a cool Slingshot, huh? You know what's cool about it? Aiming while holding down [C] and shooting by releasing the button! How cool!
+-1028 : Kokiri giving directions to Lost Woods entrance: If you're looking for Saria, Saria is in the Lost Woods, as usual. Don't tell me you don't know where that is! The entrance is up on the cliff over there!
+
+know-it-all elders & ui guides
+-1035 : Know-It-All Elder asking about screen icons: I can teach you about the icons at the top of the screen. About the yellow icons About the blue icon
+-1036 : Explaining C-Button yellow icons: The three yellow icons in the upper right are called [C] icons. They display the things you can use with the [C-Left], [C-Down] and [C-Right] buttons.
+-1037 : Explaining blue Action Icon (A button): The blue icon at the top of the screen is called the Action Icon. This Action Icon shows what action will perform when pressing [A]. Speak, Check, Open, Attack...
+-1038 : Know-It-All Elder asking about map or items: If you want to learn about the map and items, just ask me. But don't ask unless you want to hear a long explanation. What do you want to know about? About the map About equipment items
+-1039 : Explaining minimap & yellow/red arrows: There is a map displayed at the bottom right of the screen. The yellow arrow shows current position and direction facing. The red mark points to next destination.
+-103A : Explaining Equipment, C-Button, and Quest items: There are three kinds of items: Equipment items, [C] Button items and Quest items. Equipment items are things like the sword, shield and clothes. You can equip them on the Sub Screen.
+
+adult era forest villagers
+-1062 : Adult Kokiri scared of monsters in forest: Since the Great Deku Tree died, bad monsters have been spawning in the forest...
+-1067 : Adult Kokiri missing Saria: Saria went to the Forest Temple and hasn't come back... I wonder where Saria is?
+-1069 : Adult Kokiri wondering where Link went: Seven years ago, Link left the forest and never came back...
+-106C : Adult Kokiri talking about Forest Temple monsters: The forest is full of monsters now because of the curse on the Forest Temple!
+-106D : Adult Kokiri noticing Deku Sprout growth: Look! A small sprout has grown near the Great Deku Tree!
+-106E : Adult Kokiri thanking Link for clearing Forest Temple: The monsters in the forest have disappeared! Thank you for saving the forest!
+
+
+HINT DEKU SCRUBS (En_Hintnuts)
+great deku tree dungeon
+-109B : 2-3-1 Password Scrub: 231 is the secret! 231 is the order to defeat the scrubs!
+-109C : Gohma Boss Door Scrub: Use the Slingshot to shoot the eyes on the ceiling before they drop!
+-10A1 : Slingshot Path Scrub: Hit the switch on the wall to lower the water level!
+
+
+GROUNDED SALES SCRUB (En_Shopnuts)
+sales prompts
+-101B : Deku Shield Sales Offer: Would you like to buy a Deku Shield for 40 Rupees? Yes No
+-101C : Deku Sticks Sales Offer: Would you like to buy 10 Deku Sticks for 15 Rupees? Yes No
+-101D : Deku Nuts Sales Offer: Would you like to buy 5 Deku Nuts for 20 Rupees? Yes No
+
+
+BUSINESS SCRUB (En_Dns)
+upgrade sales
+-10A5 : Deku Seed Capacity Upgrade: Would you like to carry more Deku Seeds for 40 Rupees? Yes No
+-10A6 : Deku Stick Capacity Upgrade: Would you like to carry more Deku Sticks for 40 Rupees? Yes No
+-10A7 : Deku Nut Capacity Upgrade: Would you like to carry more Deku Nuts for 40 Rupees? Yes No
+
+
+DEKU MASK PANEL HEAD JUDGE (En_Dnt_Jiji)
+lost woods mask stage
+-104A : Evaluating Deku Mask: Show us your mask! We will judge its beauty!
+-104B : Mask Accepted Reward: That is a wonderful mask! We will give a capacity upgrade!
+-104C : Mask Rejected Feedback: That mask does not impress us... Show us a different mask!
+
+
+CARPENTER'S SON / GROG (En_Hs)
+adult era lost woods
+-1060 : Cojiro Trading Sequence: Cojiro usually never crows... But Cojiro crowed for you! You must be a good person!
+-1061 : Handing Odd Mushroom: Please take this Odd Mushroom to the Potion Shop in Kakariko Village before it spoils!
+
+
+CARPENTER'S SON (En_Hs2)
+child era lost woods
+-1059 : Lost Woods Warning: Everybody turns into a Stalfos in the woods... Heh heh. Except for us Kokiri, of course!

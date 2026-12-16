@@ -1,0 +1,128 @@
+================================================================================
+MESSAGE & ACTOR REFERENCE GUIDE (PRELUDE OF LIGHT)
+GERUDO VALLEY, FORTRESS, HAUNTED WASTELAND & DESERT COLOSSUS, GANONDORF
+================================================================================
+
+NABOORU (En_Nabooru / Demo_6K)
+spirit temple child era encounter outside crawlspace
+-6001 : initial meeting outside spirit temple crawlspace: I haven't seen you around, kid... What do you want?
+-6002 : responding if player asks to see temple: You're just a kid! The temple is no place for kids!
+-6003 : responding if player asks about sages: A Sage? I don't know anyone like that.
+-6004 : asking player about affiliation with ganondorf: You have nothing to do? What good timing! Can you do me a favor, kid? Wait a second, I want to ask you first--you wouldn't happen to be one of Ganondorf's...followers...would you?
+-6005 : reacting if player asks what if i am: Wha-ha-ha! Don't try to act cool, kid. I was just asking! A kid like you could never be one of Ganondorf's followers! Well, let's cut to the chase...
+-6006 : reacting if player says i hate ganondorf: Uh-huh! You've got guts. I think I like you.
+-6007 : introducing identity and gerudo lone wolf thief status: First of all, let me introduce myself. I'm Nabooru of the Gerudos. I'm a lone wolf thief. But don't get me wrong! Though we're both thieves, I'm completely different from Ganondorf. With his followers, he stole from women and children, and he even killed people!
+-6008 : explaining gerudo male king law: A kid like you may not know this, but the Gerudo race consists only of women. Only one man is born every hundred years... Even though our laws say that lone male Gerudo must become King of the Gerudos, I'll never bow to such an evil man!
+-6009 : asking player name and requesting silver gauntlets: By the way, what is your name, kid? Link?! What kind of name is that? Well...anyway... I want to ask you a favor... Will you go through this tiny hole and get a treasure that's inside? The treasure is the Silver Gauntlets. If you equip them, you can easily push and pull very heavy things!
+-600A : warning player not to keep gauntlets: No, no, no, kid! Don't even think about taking this treasure for yourself! The Silver Gauntlets won't fit a little kid like you if you try to equip them! I want you to be a good person and give them to me!
+-600B : explaining plan to sabotage ganondorf: Ganondorf and his minions are using the Spirit Temple as a hideout. Only the Silver Gauntlets will allow me to sneak deep into the temple. Once there, I'm going to steal all the treasure inside and mess up their plans! How about it? Will you do it?
+-600C : accepting player agreement: Thanks, kid! You and I, let's give Ganondorf and his followers a big surprise, shall we? If you can successfully get the Silver Gauntlets... I'll do something great for you!
+-600D : reacting if player refuses: Well, what did I expect? After all, you're just a kid!
+
+spirit temple kidnapped cutscene & iron knuckle battle
+-600E : kidnapped by twinrova magic spell: Keeeyaaah! Help me, kid!
+-600F : unmasked after iron knuckle armor breaks: Where...am I? What was I doing...?
+-6010 : re-brainwashed and ambushed by twinrova: Look at that foolish person! She came on her own to offer herself as a sacrifice to the great Ganondorf...
+
+chamber of sages awakening (sage of spirit)
+-003F : spirit medallion acquisition text: You received the Spirit Medallion! Nabooru awakens as a Sage and adds her power to yours!
+-6011 : thanking player in chamber of sages: Kid, let me thank you. Heheheh...look what the little kid has become in the past seven years--a competent swordsman!
+-6012 : expressing remorse for brainwashing: By the way... I really messed up... I was brainwashed by those old witches and used by Ganondorf to do his evil will... But isn't it funny? That a person like me could turn out to be the Sage of Spirit! And now, I'm going to fight them as one of the six Sages! Heh heh... I'm going to pay them back for what they did to me!
+-6013 : bestowing spirit medallion: Kid... No... Link, the Hero of Time! Instead of keeping the promise I made back then, I give you this Medallion! Take it!
+-6014 : final compliment to player: If only I knew you would become such a handsome person...
+
+GERUDO GUARDS & FORTRESS PATROLS (En_Ge1)
+fortress patrol & gatekeeper
+-6015 : child era valley gatekeeper warning: The Gerudo's Fortress is located beyond this gate. A kid like you has no business there.
+-6016 : adult era bridge broken warning: The bridge is broken. Nobody can cross over to the fortress right now.
+-6017 : fortress guard spotting player: Halt! Stay where you are!
+-6018 : throwing player into fortress jail cell: Stupid Kid! Get in there and keep quiet!
+
+gerudo fortress leader & archery range
+-007B : presenting gerudo membership card: You obtained the Gerudo's Membership Card! You can get into the Gerudo's training ground in their hideout.
+-6019 : gerudo leader admiring player skill: I haven't seen anyone move like that since Ganondorf! You are impressive! I am giving you this Gerudo's Membership Card! With this, you can move freely around our fortress!
+-601A : horseback archery range host greeting: Welcome to the Horseback Archery Range! 20 Rupees for one try! Do you want to try? Yes No
+-601B : horseback archery 1000 points reward: Fantastic shooting! Here is your reward! A Piece of Heart!
+-601C : horseback archery 1500 points reward: Incredible marksmanship! Take this Biggest Quiver! Now you can carry up to 50 Arrows!
+
+GERUDO FIGHTER / MINI-BOSS (En_Ge2)
+fortress cell rescue duel
+-601D : challenging player outside cell: Don't take us so lightly!
+-601E : defeated duel quote dropping small key: Impressive skills... Take the key and go!
+
+GERUDO TRAINING GROUND OVERSEER (En_Ge3)
+training ground entrance host
+-601F : welcoming player to training ground: Welcome to the Gerudo's Training Ground! Only those who have earned the Gerudo's Membership Card may enter! The fee is 10 Rupees. Do you want to enter? Yes No
+-6020 : explaining 9 keys and secret treasure: Within this training ground lie 9 keys and a secret treasure... Prove your courage and claim the prize!
+
+TWINROVA (KOUME & KOTAKE) (En_Tr)
+spirit temple brainwashing cutscene
+-6021 : koume observing ruto: She's just a little girl, but she commands a lot of respect among the Gerudo, Kotake...
+-6022 : kotake suggesting continued brainwashing: Maybe we should make her work for the great Ganondorf for a little while longer! Ho ho ho!
+-6023 : koume agreeing to brainwash: Then we should brainwash her again! Hee hee hee!
+
+boss arena entrance & fusion
+-6024 : koume fire element spell cast: With my flame, I will burn them to the bone!
+-6025 : kotake frost element spell cast: With my frost, I will freeze them to their soul!
+-6026 : double dynamite fusion announcement: Kotake and Koume's Double Dynamite Attack!
+
+defeat & bickering cutscene
+-6027 : koume reacting to defeat: Shoot, what a fresh kid! This time, we'll get serious, right Kotake?
+-6028 : kotake noticing halos above heads: What? Hey, Koume, what is that above your head?
+-6029 : koume noticing halo: I don't know, but you have one over your head too, Kotake!
+-602A : koume claiming age: But I'm only 400 years old!
+-602B : kotake claiming age: And I'm just 380 years old!
+-602C : koume exposing twin age: We're twins! Don't try to lie about your age!
+-602D : kotake calling koume senile: You must have gone senile!
+-602E : koume complaining about treatment: Who are you calling senile?! Is that how you treat your older sister?
+-602F : kotake arguing twin status: We are twins! How can you be older!
+-6030 : koume crying heartless: Keeeyaaah!! How heartless you are!
+-6031 : kotake calling ungrateful: How can you be so ungrateful?
+-6032 : ascending to heaven curse: I'll come back to haunt you!
+
+GANONDORF / GANON (En_Ganon / En_Ganondorf)
+child era drawbridge escape ambush
+-7009 : courtyard window evil gaze: Can you see the man with the evil eyes? That is Ganondorf, the leader of the Gerudos...
+-7007 : wounded guard reporting ambush: Ganondorf, the Gerudo King of Thieves, betrayed our King... Zelda's nanny, Impa, sensed danger and escaped...
+-700A : castle drawbridge confrontation: Arrrrgh! I lost her! You, over there! Little kid! You must have seen the white horse gallop past just now... Which way did it go?! Answer me!! So, you think you can protect them from me... You've got guts, kid. Heh heh heh... You want a piece of me?! Very funny! I like your attitude! Pathetic little fool! Do you realize who you are dealing with?! I am Ganondorf! And soon, I will rule the world!
+
+temple of time doorway to sacred realm
+-700B : sacred realm portal entrance cutscene: Geh heh heh! Excellent work! As I thought, you held the keys to the Door of Time! You have led me to the gates of the Sacred Realm... Yes, I owe it all to you, kid!
+
+organ tower confrontation (adult era)
+-70C8 : triforce resonance observation: The Triforce parts are resonating... They are combining into one again...
+-70C9 : revealing uncaptured triforce pieces: The two Triforce parts that I could not capture on that day seven years ago... I didn't expect they would be hidden within you two!
+-70CA : gathering all triforce parts: And now, finally, all the Triforce parts have gathered here!
+-70CB : commanding return of triforce: These toys are too much for you!
+-70CC : demanding triforce surrender: I command you to return them to me!
+
+defeat & final transformation
+-70CE : defeat speech: The Great Evil King Ganondorf... beaten by this kid?!
+-70DA : final curse against zelda: YOU...
+-70DB : cursing sages: CURSE YOU...ZELDA! CURSE YOU...SAGES!!
+-70DC : cursing link: CURSE YOU...[Link]!
+-70DD : vow of eternal return: Someday... When this seal is broken....That is when I will exterminate your descendants!!
+-70DE : triforce of power possession: As long as the Triforce of Power is in my hand....
+
+IMPRISONED CARPENTERS & BOSS MUTOH (En_Daiku)
+carpenter cell rescues
+-6033 : cell 1 ichiro rescued: Did you come here to save me? Oh, that's just swell! I'm Ichiro the carpenter! Those thieves locked me up here because I wouldn't join them... Thanks! I'm getting back to Kakariko Village!
+-6034 : cell 2 jiro rescued: Whoa! You got past those Gerudo guards?! You're amazing! I'm Jiro! Thank you for unlocking the door! I'm headin' back to work!
+-6035 : cell 3 sabooru rescued: Phew! Fresh air! I'm Sabooru! Those women guards are tough, but you're tougher! Thanks a lot, kid! See ya at Kakariko!
+-6036 : cell 4 shiro rescued: Yikes! You defeated the thief guard?! Awesome! I'm Shiro! Now all four of us are free! Thank you! Let me get out of here before they catch me again!
+
+carpenter boss mutoh
+-6037 : gerudo valley tent master craftsman: I am a master craftsman. Those Gerudo thieves...they broke the bridge. I want to fix it, but all of my workers are gone! They said working as carpenters isn't cool, and they went to the Gerudo's Fortress to become thieves... Hey, you! If you're going to the fortress, would you mind finding out what my workers are doing over there?
+-6038 : bridge fixed celebration: You brought back all four of my lazy workers! Outstanding! We fixed the bridge in no time!
+
+CARPET MERCHANT (En_Ms)
+haunted wasteland flying carpet shop
+-7021 : merchant introduction & bombchu sale offer: Well Come! I am selling stuff, strange and rare, from all over the world to everybody. Today's special is... A dangerous, running object! Terrifying! I won't tell you what it is until I see the money... How about 200 Rupees?
+-7022 : purchasing 20 bombchus: Thank you very much! What I'm selling is... Bombchu! The mark that will lead you to the Spirit Temple is the flag on the left outside the shop. Be seeing you!
+-7023 : declining purchase: Oh, that's too bad. The mark that will lead you to the Spirit Temple is the flag on the left outside the shop. If you change your mind, please come back again!
+
+BUSINESS & SALES SCRUBS (En_Dns / En_Shopnuts)
+desert colossus & spirit temple scrubs
+-10CC : desert colossus bombchu scrub: I quit! If you let me go, I'll sell you some Bombchus! 10 pieces 40 Rupees they are!
+-10CD : spirit temple shield scrub: Please forgive me! I'll sell you a Hylian Shield for 60 Rupees!
+-10CE : spirit temple arrow scrub: Please spare me! I'll sell you 30 Arrows for 40 Rupees!

@@ -1,0 +1,135 @@
+================================================================================
+MESSAGE & ACTOR REFERENCE GUIDE (PRELUDE OF LIGHT)
+VOLUME 4: ZORA'S RIVER, DOMAIN, JABU-JABU & LAKE HYLIA
+================================================================================
+
+KING ZORA (En_Kz)
+child era throne room & ruto's letter
+-400A : zoras introducing king zora: We Zoras all serve the great King Zora....
+-400B : zoras explaining throne room location: The great King Zora should be in the Royal Chamber....
+-402F : zoras expressing respect for king zora: We Zoras all respect the great King Zora! He has the dignity of a king. Oh yeah, he does. The grand King Zora has a Princess named Ruto. She's an only child.
+-7016 : mumbling while moving aside to grant access to zora's fountain: Mweep... mweep... mweep... mweep...
+-4005 : reacting to ruto's letter from jabu-jabu: ...Huh? It looks like there is something already inside this bottle... It's a letter from Princess Ruto!
+-400E : demanding respect for royal throne: Oh, that's not good. Everybody who comes around here should have respect for King Zora.
+
+adult era frozen domain & blue fire rescue
+-4012 : revived after being thawed with blue fire: Oh--I've come back to life! Was it you who saved me? Don't be nervous!
+-401A : bestowing zora tunic reward: You got a Zora Tunic! This diving suit is adult size, so it won't fit a child. Wear it, and you won't drown underwater.
+-401B : alternate interaction if player already owns zora tunic: Ohhh, I'm revived... Was it you who saved me? Don't be so nervous! I will give you a Zora Tunic as a token of my thanks. If you have this, you can... What?! You already have one? You're ready for anything, aren't you?
+
+eyeball frog prescription trading sequence
+-0009 : checking in prescription for eye drops: You checked in the Broken Goron's Sword and received a Prescription! Go see King Zora!
+-4001 : reacting to eyeball frog prescription for biggoron: These are for making Biggoron's Eye Drops? Oh, how disappointing! You should have said so in the first place! Take them to Biggoron before they spoil!
+-000E : receiving eyeball frog and handing over eye drops: You traded the Eyeball Frog for the World's Finest Eye Drops! Hurry! Take them to Biggoron!
+
+ZORA RESIDENTS & MINIGAME VARIANTS (En_Zo)
+first encounter zora (first zora spoken to in domain)
+-4006 : greeting visitor and introducing aquatic race: Who are you? We are the Zoras, the proud aquatic people! So...you say you have some connection with Hyrule's Royal Family... Well, what do you want from us?
+
+jabu-jabu & fountain lore zora (sub-type [001] near throne entrance)
+-4008 : explaining zora's fountain as river source: Zora's Fountain is the source of the river. Lord Jabu-Jabu lives in the fountain.[goto 4009]
+-4009 : detailing lord jabu-jabu patron deity & ruto's feeding duties: Lord Jabu-Jabu is the patron deity of the Zoras. Princess Ruto is in charge of preparing his meals, morning and night.
+
+king zora loyal resident (sub-type [002] in main hall)
+-400A : affirming allegiance to king zora: We Zoras all serve the great King Zora.
+-400B : giving directions to royal chamber: The great King Zora should be in the Royal Chamber.
+-402F : praising king zora and introducing princess ruto: We Zoras all respect the great King Zora! He has the dignity of a king. Oh yeah, he does. The grand King Zora has a Princess named Ruto. She's an only child. She's also a wild tomboy, and it seems like she's always causing the King a lot of trouble!
+
+jabu-jabu fish offering guide (sub-type [003])
+-400C : asking player if lord jabu-jabu has been seen: Have you seen Lord Jabu-Jabu? Yes No
+-400D : explaining fish offering legend if player answers yes: According to the "Legend of Zora," the act of offering a fish to Lord Jabu-Jabu will make you happy.
+-400E : giving fountain access advice if player answers no: Oh, that's not good. Everybody who comes around here should see Lord Jabu-Jabu at least once! Zora's Fountain is just beyond King Zora's throne. That is where Lord Jabu-Jabu swims. But...unless you have King Zora's permission, you can't go to Zora's Fountain.
+
+princes ruto search party zora (sub-type [004])
+-400F : explaining search efforts for missing princess ruto: We haven't found Princess Ruto even though some of us have searched as far as Lake Hylia....
+-4010 : asking player to report clues to king zora: If you find any clues to Princess Ruto's whereabouts, will you show them to King Zora?
+
+water flow lore zora (sub-type [005])
+-4011 : explaining hyrule water system from fountain to lake hylia: All of the water in Hyrule flows from Zora's Fountain. That water flows through Zora's River, which eventually reaches Lake Hylia to the south.
+
+diving game recommender zora (sub-type [006])
+-4007 : recommending waterfall high dive game: We are good at diving! How about you? If you want to be a master diver, try the diving game at the top of the waterfall! Have you tried it already?
+
+fish buyer zora (sub-type [007] near shop)
+-402A : complaining about zora shop fish prices: I want to buy a fish, but they are a little too expensive... I have no choice but to catch one of the fishes that's swimming around out there.
+
+waterfall diving game host (sub-type [009] at top of waterfall)
+-4007 : hosting 20 rupee diving minigame: Diving Game 20 Rupees. Want to play? OKAY! Pick up all the Rupees I throw from here. You have only a limited amount of time! When you pick them all up, come back here! I'll give you something very nice! START!
+-009A : rewarding silver scale upon completing dive challenge: What a graceful dive! Now, please take this! This is a "scale" of our kind. With this, you can dive much deeper under the water.
+
+post-jabu-jabu rescued zoras (child era domain)
+-402E : celebrating lord jabu-jabu's recovery: Oh, it's you, [Link]! Thanks to you, Lord Jabu-Jabu is back to normal!
+-402B : thanking player for saving princess ruto: Oh, [Link]! So, you saved the Princess, eh? I really appreciate it!
+-402D : gossiping about ruto talking about player: Oh, hi [Link]! You're all Princess Ruto will talk about lately!
+-4033 : hinting at king zora's reward after finding letter: You found Princess Ruto! Now King Zora will give you the Spiritual Stone of Water... Well, maybe....
+
+lake hylia zora residents
+-4021 : lake hylia shore zora (sub-type [001]) asking about lake anomalies: I am a Zora. Have you seen anything strange in the lake? The river carries many things into this lake!
+-4020 : lake hylia searching zora asking about ruto: I am a Zora. Have you seen a pretty Zora girl around here?
+
+mask reactions (zora residents)
+-4035 : zora mask reaction: Yeah, right. You look a little small for a Zora...
+-4036 : gerudo mask reaction: Red hair...tan skin... I've seen people like that before...
+-4037 : spooky / goron / truth mask reaction: You don't look like you can swim very well...
+
+adult era frozen zoras
+-4038 : frozen zoras under ice sheet: Sealed under thick ice sheet in Zora's Domain due to the curse originating from the Water Temple.
+
+CHILD PRINCESS RUTO (En_Ru1)
+jabu-jabu's belly encounter & carrying
+-4005 : message inside ruto's letter bottle: Help me! I'm inside Lord Jabu-Jabu's belly! --Ruto
+-401D : first encounter inside jabu-jabu: Who are you?! I am Ruto, Princess of the Zoras! I don't need your help! Leave me alone!
+-401E : stubborn refusal to leave without lost item: I'm not leaving until I find what I lost! You go away!
+-401F : instructing player while being carried: Carry me properly! If you drop me, I'll never forgive you!
+-4020 : spotting zora's sapphire: Oh! There it is! My mother's stone! You actually found it!
+-4021 : falling down platform shaft: Kyaaaa! Save me!
+
+jabu-jabu clear & zora's sapphire engagement
+-4022 : thanking player after defeating barinade: Thank you for saving me... As a reward, I will give you my most precious possession...
+-4023 : bestowing zora's sapphire as engagement token: This is the Zora's Sapphire, the Spiritual Stone of Water! My mother gave it to me and told me to give it only to the person who would become my spouse... So, you are my fiancé now!
+-0082 : zora's sapphire acquisition text: You obtained the Zora's Sapphire! This is the Spiritual Stone of Water passed down by the Zoras!
+
+ADULT PRINCESS RUTO (En_Ru2 / Demo_Ru)
+water temple encounter & sage awakening
+-4024 : greeting adult player in water temple: [Link]! You've grown so big! I knew you'd come!
+-4025 : explaining water temple curse & frozen domain: Ganondorf's curse has frozen Zora's Domain and trapped my people under ice... To break the curse, we must defeat the monster at the bottom of this temple!
+-4026 : awakening as sage of water in chamber of sages: Thank you, [Link]... As the Sage of Water, I bestow upon you the Water Medallion!
+-003D : water medallion acquisition text: You received the Water Medallion! Ruto awakens as a Sage and adds her power to yours!
+
+MAGIC BEAN SALESMAN (En_Ms)
+zora's river entrance eating beans & selling
+-4039 : offering magic beans (scaling prices 10 to 100 rupees): Chomp chomp chomp... How about some Magic Beans? 10 Rupees for one piece!
+-403A : bean planting advice: If you want to plant beans, go around and look for soft soil. Chomp chomp chomp.
+-403B : sold out message: Oh, too bad! We're sold out! Chomp chomp... What? Oh, these beans are not for sale!
+
+LAKESIDE PROFESSOR / SCIENTIST (En_Mk)
+lakeside laboratory medicine research & diving rewards
+-4018 : introducing laboratory research: Hello there, friend. I'm researching the process of making medicine by mixing Lake Hylia's water with various unusual compounds.
+-4019 : evaluating shallow pool dive: You may not have noticed, but I've been watching you. You should be able to dive deeper!
+-4014 : eyeball frog eye drops crafting: Ooh... Eye drops... We do have the ingredients. Can you make it before they spoil?
+-4030 : handing over eye drops: Here it is. This medicine doesn't have any preservatives in it. So it won't last long at this temperature. Run as fast as you can to Death Mountain!
+-401C : rewarding piece of heart for 8-meter pool dive: Fantastic! You touched the bottom just now! Take this Piece of Heart!
+
+FISHING POND MAN & MINIGAME (Fishing / Id: 00FE)
+fishing pond rental & rules
+-4031 : welcoming customer and explaining rules: Welcome to the Fishing Pond! It costs 20 Rupees to rent a rod and fish for as long as you like!
+-4032 : weighing fish catch: Let me weigh your catch! Wow, this fish weighs [!?] pounds! Do you want to keep it or let it go? Keep Let it go
+-4033 : child era record catch reward (piece of heart): That's a new record! As a reward for your fishing skill, take this Piece of Heart!
+-4034 : adult era record catch reward (golden scale): That's an impressive catch! Here is the Golden Scale!
+-4035 : stealing fisherman's hat easter egg: Hey! That's my hat! Give it back! ...Well, I guess you can wear it if you want, but don't tell anyone!
+-4036 : sinking lure cheating warning: Hey! You're using an illegal sinking lure! I can't register this fish on the record board!
+
+PIERRE & BONOORU THE SCARECROWS (En_Kakasi / En_Kakasi3)
+scarecrow's song recording & hookshot target spawn
+-40A0 : bonooru introducing musical genius memory: I am Bonooru, the scarecrow musical genius! I hear a song once, and I never forget it, baby!
+-40A1 : recording player's custom scarecrow's song: Play a tune on your ocarina! I'll remember it for you, baby!
+-40A2 : adult era reunion & pierre summoning explanation: OH YEAHHH!! That's the tune! Whenever you play that song, my buddy Pierre will appear to help you!
+
+ZORA SHOPKEEPER (En_Ossan)
+zora's domain shop items
+-403C : shopkeeper greeting & item requirements: If you want to buy fish, you need a container to put them in.
+-403D : adult era tunic pricing comment: You say you want to buy a Zora Tunic? That tunic is made of the finest material, and is therefore exceedingly expensive!
+
+BUSINESS SCRUBS (En_Dns) & SALES SCRUBS (En_Shopnuts)
+regional secret grottos & dungeon sales
+-403E : selling deku nuts / seeds / potions in secret grottos & dungeons: Forgive me! I'll sell you items at a discount if you spare me!

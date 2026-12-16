@@ -1,0 +1,304 @@
+================================================================================
+MESSAGE & ACTOR REFERENCE GUIDE (PRELUDE OF LIGHT)
+HYRULE MARKET, CASTLE, SAGES & LON LON RANCH
+================================================================================
+
+KAEPORA GAEBORA / THE OWL (En_Owl)
+kokiri forest exit & hyrule field entrance
+-104D : greeting player leaving forest: [sound 3880]All of the young Deku Scrub brothers agree...you look exactly like our sacred forest totem! [sound 3880]As an offering from us, please accept these Deku Sticks. We will also enhance your carrying skills! Abracadabra! [sound 3880]Alakazaaaam!
+-104E : explaining hyrule map & journey: Since the Great Deku Tree withered...more meanies have been appearing in the forest... I'm scared!
+hyrule castle town entrance
+-700E : greeting player near market gate: It seems like it's taking forever for dawn to come... The view of Hyrule Castle in the morning sun is so fantastic!
+-700F : advising player to seek princess zelda: To save the forest girl, you need another skill... Head to Kakariko Village!
+kakariko village entrance
+-2008 : greeting player at kakariko entrance: Hoo-hoo! Kakariko Village lies ahead at the foot of Death Mountain. The gravekeeper Dampé lives in the graveyard.
+-2009 : repeat prompt at kakariko: Did you get all that? Yes No
+death mountain trail & summit
+-3001 : greeting player on death mountain trail: Hoo-hoo! Climbing Death Mountain requires caution! Falling rocks and extreme heat lie ahead.
+-3002 : offering flight down mountain to kakariko: Hold onto my talons! I can fly you down safely to Kakariko Village! Do you want a ride? Yes No
+lake hylia & fishing pond area
+-4001 : greeting player at lake hylia: Hoo-hoo! Lake Hylia is a serene body of water... The Zora's River empties into this lake.
+-4002 : offering flight to hyrule castle town: I can carry you across the skies straight to Hyrule Castle Town! Shall we depart? Yes No
+gerudo valley entrance
+-6001 : warning player at gerudo valley: Hoo-hoo! The Haunted Wasteland lies beyond Gerudo Valley... Only those with courageous hearts may cross the desert!
+-6002 : repeat prompt at gerudo valley: Did you understand my advice? Yes No
+lost woods / sacred forest meadow path
+-1050 : guiding player through lost woods: The Forest Temple is located in the Sacred Forest Meadow in the far side of the Lost Woods.
+-1051 : repeat prompt in lost woods: Saria went to the temple and hasn't come back...
+
+CHILD PRINCESS ZELDA (En_Zl1 / En_Zl4)
+courtyard introduction & dream prophecy
+-70F9 : noticing fairy partner: Oh? What's that? Is that...
+-70FA : asking about forest spiritual stone: a fairy?! Then, are you... Are you from the forest?
+-70FB : reacting if player denies holding stone: Then...then...you wouldn't happen to have...the Spiritual Stone of the Forest, would you?! That green and shining stone...
+-70FC : describing dream prophecy of dark storm clouds and ray of light: I had a dream...In the dream, dark storm clouds were billowing over the land of Hyrule... But suddenly, a ray of light shot out of the forest, parted the clouds and lit up the ground... The light turned into a figure holding a green and shining stone, followed by a fairy...
+-70FD : identifying prophecy connecting to forest child: I know this is a prophecy that someone would come from the forest... Yes, I thought you might be the one...
+-70FE : apologizing for excitement and introducing identity: Oh, I'm sorry! I got carried away with my story and didn't even properly introduce myself!
+-70FF : stating name and royal title: I am Zelda, Princess of Hyrule.
+-702F : surprised by player in courtyard: Who are you? How did you get past the guards?
+-7030 : asking player about possession of stone: Do you have it? Yes No
+-7031 : doubtful if player denies stone: Well, that's odd... I thought you might be the one from my dream... You really don't have it? Tell me the truth...
+-7032 : confirming player holds spiritual stone of forest: Just as I thought!
+-7033 : asking player to keep royal secret confidential: Please keep this a secret from everyone... OK No
+-7034 : asking player not to reveal secret to others: C'mon...don't be a blabber-mouth!
+-7035 : sharing secret legend of triforce and sacred realm: The legend goes like this...
+-7073 : reassuring player of prophecy accuracy: Please believe me.... My prophecies have never been wrong!
+window observation & ganondorf warning
+-7009 : looking through courtyard window at ganondorf: Can you see the man with the evil eyes? That is Ganondorf, the leader of the Gerudos. They hail from the desert far to the west. Though he swears allegiance to my father, I am sure he is not sincere. The dark clouds that covered Hyrule in my dream... They must symbolize that man!
+-7036 : explaining ganondorf's plot to conquer sacred realm: The three goddesses hid the Triforce containing the power of the gods somewhere in Hyrule.The power to grant the wish of the one who holds the Triforce in his hands.If someone with a righteous heart makes a wish, it will lead Hyrule to a golden age of prosperity....If someone with an evil mind has his wish granted, the world will be consumed by evil...That is what has been told....So, the ancient Sages built the Temple of Time to protect the Triforce from evil ones.
+-7037 : asking player to collect remaining spiritual stones: That's right... The Temple of Time is the entrance through which you can enter the Sacred Realm from our world. But the entrance is sealed with a stone wall called the Door of Time. And, in order to open the door, it is said that you need to collect three Spiritual Stones. And another thing you need...is the treasure that the Royal Family keeps along with this legend...
+-7038 : reacting if player hesitates to take quest: Oh, I'm sorry. I'm not very good at storytelling...
+-7039 : entrusting zelda's letter with royal seal: What happened? Did he see you? Don't worry. He doesn't have any idea what we're planning...yet!
+zelda's letter & escape from castle
+-700A : ganondorf pursuing royal carriage during castle escape: Geh heh heh! Excellent work!As I thought, you held the keys to the Door of Time!You have led me to the gates of the Sacred Realm...Yes, I owe it all to you, kid!
+-700B : leaving ocarina of time in castle moat during escape: Please! If you don't hurry, he'll be gone!
+
+ADULT PRINCESS ZELDA (En_Zl2 / En_Zl3)
+temple of time identity reveal
+-7056 : reappearing at temple of time altar: I've been waiting for you, Hero of Time...
+-7057 : revealing sheik identity and escape story: When evil rules all, an awakening voice from the Sacred Realm will call those destined to be Sages, who dwell in the five temples. One in a deep forest... One on a high mountain... One under a vast lake... One within the house of the dead... One inside a goddess of the sand... Together with the Hero of Time, the awakened ones will bind the evil and return the light of peace to the world... This is the legend of the temples passed down by my people, the Sheikah.
+-7058 : explaining triforce split into three parts: Oh, I'm sorry. We're not open for business yet. Please come back soon!
+-7059 : entrusting light arrows to player: Use the Master Sword! Destroy Ganon with the sacred sword!
+-705A : ambushed and captured in dark magic crystal: I have been waiting for you, [Link].
+ganon's castle escape & final victory
+-706D : calling player to finish ganondorf with master sword: [Link]! Finish him off with the sword of time, the Master Sword!
+-706F : thanking player for sealing ganondorf in evil realm: Thank you, [Link]... Thanks to you, Ganondorf has been sealed inside the Evil Realm! Thus, peace will once again reign in this world...for a time.
+-7070 : bidding farewell as player returns to childhood: Thank you... [Link]...Good-bye....
+-70CF : rejoining player after ganondorf defeat: [Link]....!
+-70D0 : evaluating ganondorf downfall: Ganondorf...pitiful man... Without a strong, righteous mind, he could not control the power of the gods...and...
+-70D1 : warning of collapsing tower: [Link], listen to me! This tower will collapse soon! With his last breath, Ganondorf is trying to crush us in the ruins of the tower! We need to hurry and escape!
+-70D2 : leading escape down collapsing tower: Please follow me!
+-70D3 : reaching castle ruins: It's over...it's finally over...
+-70D4 : apologizing for absence in battle: [Link]... I'm sorry I couldn't help you in the battle before!
+-70D5 : hearing rumbling from castle rubble: What is that sound?
+-70D6 : holding ganon at bay with magical energy: [sound 685F]There's no way he's going to hold me back again! This time, we fight together!
+-70D7 : calling player to retrieve master sword: [Link]! The Master Sword is here! Hurry up!!
+-70D8 : binding ganon for final strike: I'm using my power to hold the Evil King! You use your sword and deliver the final blow!
+-70D9 : calling six sages to seal ganon: Six Sages... Now!!
+-70E6 : noticing master sword blade: [Link], isn't that...?!
+-70E7 : identifying legendary master sword: It's that legendary blade...
+-70E8 : exclaiming master sword name: The Master Sword!!
+-70E9 : entrusting quest to find sages and save hyrule: Find the other Sages and save Hyrule!
+
+SHEIK (En_Xc)
+temple of time awakening
+-7050 : greeting adult player upon master sword pull: Look [Link]! You're big now!! You've grown up!
+-7051 : explaining seven years time skip: The Master Sword is a sacred blade which evil ones may never touch.... Only one worthy of the title of "Hero of Time" can pull it from the Pedestal of Time.... However, you were too young to be the Hero of Time.... Therefore, your spirit was sealed here for seven years. And now that you are old enough, the time has come for you to awaken as the Hero of Time! Well, do you understand your destiny? Yes No
+-7052 : explaining five sacred temples requirement: Right, it looks like you are confused... Let me tell you again, from the beginning.[goto 7051]
+-7053 : giving directions to forest temple: But, remember... Though you opened the Door of Time in the name of peace... Ganondorf, the Gerudo King of Thieves, used it to enter this forbidden Sacred Realm! He obtained the Triforce from the Temple of Light, and with its power, he became the King of Evil... His evil power radiated from the temples of Hyrule, and in seven short years, it transformed Hyrule into a world of monsters. My power now has only little influence, even in this Sacred Realm... Namely, this Chamber of Sages. But there is still hope... The power of the Sages remains. When the power of all the Sages is awakened... The Sages' Seals will contain all the evil power in the void of the Realm... I, Rauru, am one of the Sages... And... Your power to fight together with the Sages makes you the Hero of Time! The Hero of Time, chosen by the Master Sword! Keep my spirit with you... And, find the power of the other Sages and add their might to your own!
+-7054 : returning to temple of time: [Link]...we're back in the Temple of Time... But have seven years really passed? It looks like you won't be able to use some of the weapons you found as a kid anymore... Let's get out of here!
+-7055 : teaching warp songs overview: Heyyy, what...? What's wrong with loitering around all day? Huh, kid?
+-700F : advising player to seek skill in kakariko village: To save the forest girl, you need another skill... Head to Kakariko Village!
+-7010 : confirming player has skill for forest temple: It looks like you have the skills you need... The forest girl is waiting for your help....
+-7074 : evaluating temple clear and remaining sage awakenings: You destroyed the wicked creatures that haunted the temple and awakened the Sage... But there are still other Sages who need your help. In order to awaken all the other Sages, you must become even more powerful. You must travel over mountains... under water... and even through time...
+-7075 : explaining master sword and ocarina time travel mechanics: As long as you hold the Ocarina of Time and the Master Sword, you hold time itself in your hands... [Link], we shall meet again!
+-7077 : introducing identity as sheikah survivor: I am Sheik. Survivor of the Sheikahs...
+-7078 : recognizing player as hero of time: As I see you standing there holding the mythical Master Sword, you really do look like the legendary Hero of Time...
+-7079 : explaining quest to awaken five sages: If you believe the legend, you have no choice. You must look for the five temples and awaken the five Sages....
+-707A : identifying forest temple sage: One Sage is waiting for the time of awakening in the Forest Temple. The Sage is a girl I am sure you know... Because of the evil power in the temple, she cannot hear the awakening call from the Sacred Realm... Unfortunately, equipped as you currently are, you cannot even enter the temple... But, if you believe what I'm saying, you should head to Kakariko Village... Do you understand, [Link]?
+-707B : advising player to visit kakariko village before forest temple: I thought I should entrust the Ocarina to you... I thought that would be our best chance...
+sacred forest meadow (minuet of forest)
+-705B : reciting forest verse: [Link], the Hero of Time... You have overcome many hardships and awakened six Sages. And now you have a final challenge, a showdown with Ganondorf, the King of Evil....
+-705C : teaching minuet of forest: If you would seek the sacred triangle, listen well...The resting place of the sacred triangle, the Sacred Realm, is a mirror that reflects what is in the heart...the heart of one who enters it... If an evil heart, the Realm will become full of evil; if pure, the Realm will become a paradise.The Triforce...the sacred triangle... it is a balance that weighs the three forces: Power, Wisdom and Courage.If the heart of the one who holds the sacred triangle has all three forces in balance, that one will gain the True Force to govern all.But, if that one's heart is not in balance, the Triforce will separate into three parts: Power, Wisdom and Courage.Only one part will remain for the one who touched the Triforce...the part representing the force that one most believes in.If that one seeks the True Force, that one must acquire the two lost parts.Those two parts will be held within others chosen by destiny, who will bear the Triforce mark on the backs of their hands.
+death mountain crater (bolero of fire)
+-705D : reciting fire verse: Seven years ago, Ganondorf, the King of Thieves, used the door you opened in the Temple of Time and entered the Sacred Realm. But when he laid his hands on the Triforce, the legend came true.
+-705E : teaching bolero of fire: The one who holds the Triforce of Courage is... You, [Link]!
+ice cavern / lake hylia (serenade of water)
+-705F : reciting water verse: And the other, who holds the Triforce of Wisdom... is the seventh Sage, who is destined to be the leader of them all...
+-7060 : teaching serenade of water: It is I, the Princess of Hyrule, Zelda.
+kakariko village in flames (nocturne of shadow)
+-7061 : reciting shadow verse: I apologize for meeting you in disguise, but it was necessary to hide from the King of Evil. Please forgive me...
+-7062 : teaching nocturne of shadow: I saw you as I was escaping from the castle with my attendant, Impa.
+desert colossus (requiem of spirit)
+-7063 : reciting spirit verse: As long as you had the Ocarina in your possession, I thought Ganondorf could never enter the Sacred Realm, but... something I could never expect happened...
+-7064 : teaching requiem of spirit: That rumbling...It can't be!?
+
+IMPA (Demo_Im)
+courtyard escort & castle departure
+-703A : introducing identity as royal guardian sheikah: Please! OK I don't believe you.
+-703B : escorting player out of castle courtyard: Thank you!
+-703C : overlooking death mountain from castle wall: My attendant will guide you out of the castle. Don't be afraid to talk to her.
+teaching zelda's lullaby
+-703D : teaching royal family song zelda's lullaby: The Spiritual Stone... You finally found it! It is said that the races that hold the Spiritual Stones open their minds only to one who knows the melody of the Royal Family. But you already know that, don't you?
+-703E : explaining magic power of zelda's lullaby: Hey, have you heard that Princess Zelda sees prophetic visions in her dreams?
+chamber of sages & castle barrier
+-70E3 : announcing shadow barrier dispelled in ganon's castle: The Shadow Barrier is dispelled! Please save the Princess!
+
+RAURU (Demo_Ra)
+chamber of sages & sacred realm awakening
+-704E : awakening adult player in chamber of sages: [Link]... Wake up... [Link], the chosen one...
+-704F : introducing identity as sage of light: I am Rauru, one of the ancient Sages... Ages ago, we ancient Sages built the Temple of Time to protect the entrance to the Sacred Realm... This is the Chamber of Sages, inside the Temple of Light... The Temple of Light, situated in the very center of the Sacred Realm, is the last stronghold against Ganondorf's evil forces. The Master Sword--the evil- destroying sword that you pulled out of the Pedestal of Time--was the final key to the Sacred Realm. [Link]... Don't be alarmed... Look at yourself...!
+-706C : commanding sages to open sealed door to evil realm: Ancient Creators of Hyrule!Now, open the sealed door and send the Evil Incarnation of Darkness into the void of the Evil Realm!!
+-706E : commanding sealed door to close forever on ganondorf: Oh sealed door opened by the Sages... Close forever with the Evil Incarnation of Darkness within!!
+-70E5 : announcing light barrier dispelled in ganon's castle: The Light Barrier is dispelled! Hurry!
+
+CASTLE COURTYARD GUARDS (En_Heishi1)
+courtyard security & expulsion
+-704B : spotting player sneaking in courtyard: Something happened in the castle! Kid, you'd better be careful!
+-704C : expelling player from castle courtyard: With that key, proceed to the room ahead. Go, go!
+-704D : accepting 10 rupee bribe to enter courtyard: The one riding on the white horse holding the little girl... Wasn't that a legendary Sheikah?
+-7071 : considering gate passage request: Do you really want to go through this gate that much? Let me think about it... OK, but in return...[goto 7072]
+-7072 : demanding 10 rupee fee for gate passage: Give me 10 Rupees... Yes No
+
+HYRULIAN GUARDS (En_Heishi2)
+castle gate & night security
+-7003 : warning youth to stay indoors at night: Kids shouldn't be wandering around town at nighttime! Stay indoors until morning!
+-7006 : stating security lockdown at castle gate: There's a lot going on in the castle right now. I can't allow even a dog to get into the castle!
+back alley wounded guard dying sequence
+-7007 : wounded guard reporting gerudo leader betrayal and impa escape: Unnngh...are you the boy from the forest...? I-I-I've finally met you... I-I-I have something to t-t-tell you... Ganondorf, the Gerudo King of Thieves, betrayed our King... Zelda's nanny, Impa, sensed danger and escaped from the castle with our Princess... I tried to stop Ganondorf's men from chasing them...but... The Princess was...waiting for a boy from the forest...that's you... She wanted to give something to the boy... If you received it from the Princess, hurry...to the Temple of Time....
+-7008 : observing wounded guard passing away in back alley: He's not moving anymore....
+
+HYRULE CASTLE GUARD (En_Heishi3)
+kakariko gate post & keaton mask request
+-2000 : guarding death mountain trail gate at kakariko: Halt! Beyond this gate lies Death Mountain Trail. Only authorized personnel may enter.
+-2001 : checking zelda's letter with royal seal: You have a letter from Princess Zelda?! Let me see that! Wow, it's real!
+-2002 : requesting keaton mask for child: My kid wants a Keaton Mask. If you get one from the Happy Mask Shop, bring it to me!
+
+HYRULE GUARD (TOWN GATE & NIGHT) (En_Heishi4)
+town gate daytime welcome & nighttime check
+-702D : calling player at town gate: Hey you! Stop! You, kid, over there!
+-702E : checking player identity at gate: !Who?!
+
+HYRULE MARKET TOWNSPEOPLE (En_Hy)
+explaining man in blue & white (En_Hy sub-type 000A)
+-7023 : welcoming forest visitor to hyrule city: Hey, forest boy! This is the city of Hyrule! Take your time and enjoy the sights![goto 7024]
+-7024 : giving directions to castle street and back alleys: If you came here to see Hyrule Castle, take the street on your right. If you want to see the back alleys of the town, take the street to the left.
+bald man in brown (En_Hy sub-type 000F)
+-7015 : sharing lore about hylian ear size and divine voices: They say we Hylians have big ears in order to hear the voices of the gods...but I've never heard them!
+bored man by jars (En_Hy sub-type 0010 - man in white top)
+-7004 : expressing boredom and suggesting jar breaking in pot house: Man, I am SO bored... Things would sure be more interesting if there were more... troubles in the world... Hey, that's just between you and me, OK? Anyway, maybe we can let off some steam by breaking these jars. Stand near a jar and press [A] to lift it. Press [A] again to toss it!
+-7005 : adding follow-up comment about jar breaking: That's great! I forgot to tell you...
+old woman in white (En_Hy sub-type 0006)
+-700E : observing dawn view of hyrule castle in morning sun: It seems like it's taking forever for dawn to come... The view of Hyrule Castle in the morning sun is so fantastic!
+thin woman in lilac (En_Hy sub-type 0008)
+-7011 : advising player to bring empty bottle for potion purchases: If you want potions, you'd better bring an empty bottle. Understand, young man?
+thin woman in blue & yellow (En_Hy sub-type 000B)
+-7012 : explaining bazaar model display due to goron city supply shortage: I'm sorry, but this is just a model. Because of the crisis in Goron City, we haven't received any shipments lately and we're out.
+staunch man in two shades of green (En_Hy sub-type 0011)
+-7013 : recommending hylian shield purchase before climbing death mountain: If you plan on scaling Death Mountain, buy a Hylian Shield. You can defend yourself against falling rocks with that shield. But it might be a little bit big for a kid....
+red-haired man in green & lilac (En_Hy sub-type 000D)
+-7016 : recommending visit to lon lon ranch for delicious milk: Kid, have you been to Lon Lon Ranch? Their milk is delicious! There are many horses there, and the young daughter of the ranch owner is cute![goto 7017]
+-7017 : giving field directions to lon lon ranch south of town: To get to Lon Lon Ranch, after you leave town, head due south across the field. You should visit the ranch at least once!
+staunch man in black & green (En_Hy sub-type 0004)
+-7018 : sharing story of swimming moat to see royal courtyard: I wanted to see Princess Zelda! I avoided the guards... Swam through the moat... I was almost there when they caught me![goto 7019]
+-7019 : describing getting stuck in castle drain pipe: I found a small drain hole on the right side of the castle that I thought I could sneak into, but I got stuck there.
+bearded, red-haired man in green & white (En_Hy sub-type 000E)
+-701A : bragging about beard appearance: Ahem! Hrrrm! This beard is my pride and joy! Doesn't it look luxuriant, kid?!
+-701B : asking if player is looking for ranch owner: Ahem! Hrrrm! This beard is my pride and joy! Doesn't it look luxuriant, kid?! What?! You're looking for the guy from Lon Lon Ranch? Hmm, maybe...[goto 701C]
+-701C : mentioning delivery boxes brought to castle: I saw a guy with a shabby-looking beard delivering some boxes to the castle.
+jogging man / sakon (En_Hy sub-type 0003)
+-701F : laughing at individual who attempted castle infiltration: Wha-ha-ha! What a crazy guy! Can you believe this guy was crazy enough to try to sneak into the castle to see Princess Zelda?[goto 7020]
+-7020 : commenting on tightened castle security: All because of this idiot, they've tightened security at the castle. Wha-ha-hah!
+man in two shades of green (En_Hy sub-type 0014)
+-701D : asking player about temple of time location in northeast town: Do you know about the Temple of Time that we have in the northeast part of town?[goto 701E]
+-701E : sharing legend of temple of time as entrance to sacred realm: Legends say that the Temple of Time is the entrance to the Sacred Realm... Did you know that?
+old man in blue (En_Hy sub-type 0007)
+-7021 : expressing satisfaction with sales earnings: I made a lot of money! Maybe I should go look for more things to sell![goto 7022]
+-7022 : planning travel to lake hylia to gather floating goods: I know! I should go to Lake Hylia! Many things float down the river and end up there! Hah hah!
+fat woman in light blue (En_Hy sub-type 0000)
+-7025 : complimenting player appearance: Ohh... You are...so handsome... Just like the King of Hyrule... Hee hee...
+fat woman in white, blues & yellow (En_Hy sub-type 0001)
+-7026 : flattering player beauty: Ohh... You are... more beautiful... than Princess Zelda... Ohh...
+bearded man in white & green (En_Hy sub-type 0002)
+-7027 : sharing history of shadow folk sheikah clan: Have you heard the legend of the "Shadow Folk"? They are the Sheikah...the shadows of the Hylians. They say they swore allegiance to the King of Hyrule and guarded the Royal Family. But with the long peace, no one has seen a Sheikah around here for a long time. However...[goto 7028]
+-7028 : mentioning sheikah guardian residing in castle: I heard there is one Sheikah woman living in the castle...
+laughing man in red & white (En_Hy sub-type 0009)
+-7014 : explaining back itching movements near market square: I'm not dancing, you know... My back itches! Ooh! Aaah! Ooh!
+general townspeople & night fear
+-7002 : welcoming visitor to hyrule castle town: Welcome to Hyrule Castle Town. It's a peaceful, prosperous town.
+-7043 : commenting on popular mask trends in town: Hey, who bumped me?!
+-7044 : recommending shooting gallery minigame: We don't see a lot of Gerudos in these parts... Something fishy is going on!
+-7045 : recommending treasure chest game: Wasn't that Princess Zelda riding on the white horse?!
+-7046 : recommending bombchu bowling alley: I almost got kicked by that black horse!
+-7049 : expressing fear of night monsters: Look at that guy--he's so scared! What a wimp! Ha ha hah!
+-704A : expressing foreboding feeling about dark events: I have a feeling something terrible is going to happen... Maybe I should leave town soon.
+-70EA : observing scary individual leaving town rapidly: That scary-looking man took off out of here really fast!
+-70EB : expressing fear of dark atmosphere: Oh so scary... Oh so scary...
+-70EC : declining conversation due to fear: Hey, what do you want? I don't have time to talk to you!
+
+BEGGING MAN (En_Hy sub-type 0005)
+market bottle content purchase
+-700C : requesting bottle contents purchase using c buttons: Please...with [C]... Please sell me the contents of a bottle... Please...with [C]...
+-70ED : asking player to sell bottled contents: Please...with [C]... Please sell me something... Please...with [C]...
+-70EE : declining unbottled items: No... That's not what I want... I want something inside a bottle... I didn't mean that thing...
+-70EF : declining non-matching items: No... I can't take that... That's not what I want to buy...
+-70F0 : purchasing blue fire for 150 rupees: Oh, that's Blue Fire! I'll buy it for 150 Rupees! All sales final, OK?
+-70F1 : purchasing fish for 100 rupees: Oh, a Fish! I'll buy it for 100 Rupees! All sales final, OK?
+-70F2 : purchasing bug for 50 rupees: Oh, it's a cute little Bug! I'll buy it for 50 Rupees! All sales final, OK?
+-70F3 : purchasing fairy for 25 rupees: Oh, a darling little Fairy! I'll buy it for 25 Rupees! All sales final, OK?
+
+DOG OWNER (En_Hy sub-type 0008 / En_Dog)
+lost dog sidequest
+-7047 : asking player to help find lost dog richard in back alley: That guy riding on the black horse must have been Ganondorf, who is renowned as the Gerudo King of Thieves.
+-7048 : rewarding player with heart piece for returning richard: What happened?!
+
+HAGGLING TOWNSPERSON (En_Mu)
+market stall negotiation
+-7041 : bargaining over price of market goods: C'mon, can't you make it any cheaper?
+-7042 : settling market purchase transaction: Hey, let go! It's mine! I found it first!
+
+CUCCO GIRL / MARKET CHILD (En_Niw_Girl)
+market cucco chase
+-7000 : expressing frustration trying to catch runaway cucco in market square: I can't catch that Cucco!
+
+HAPPY MASK SHOP CUSTOMER (En_Guest)
+mask shop display examination
+-703F : examining masks on display at happy mask shop: Huh? What? Shoo, kid! Shoo!
+-7040 : commenting on mask craftsmanship: There are three hollows and an inscription here.... Ye who owns 3 Spiritual Stones Stand with the Ocarina of Time And play the Song of Time That is how the inscription reads.
+
+HONEY & DARLING (En_Tg)
+market square romance
+-7001 : rushing to market date: Huff huff! I'm late! I'm late! For a very important date!
+
+TALON (En_Ta)
+castle courtyard sleeping cutscene
+-702A : sleeping outside castle courtyard: Z Z Z Z Z.... Mumble mumble... Welcome...our ranch is so fun... C'mon and look around...
+-702B : waking up after player uses super cucco: What in tarnation? Can't a person get a little shut- eye around here?
+-702C : introducing identity as lon lon ranch owner: Hello, and who might you be? Yep, I'm Talon, the owner of Lon Lon Ranch. I went to the castle to deliver some milk, but I sat down here to rest, and I guess I fell asleep... [sound 6852]What?! Malon was looking for me? I'm gonna catch it from her now! I messed up bad, leaving Malon behind to wait for me! She's really gonna let me have it!
+lon lon ranch management & minigame
+-2004 : offering super cucco minigame at ranch: Welcome to Lon Lon Ranch! Want to play the Super Cucco minigame for 10 Rupees? Yes No
+-2005 : congratulating player on winning super cucco game: Great job! You found all three Super Cuccos! Here's a bottle of Lon Lon Milk!
+-2006 : explaining ranch milk benefits: Lon Lon Milk is very nutritious! Drink it to restore your health!
+
+MALON (CHILD ERA) (En_Ma1)
+castle market meeting & super cucco egg
+-7029 : asking if player came to see princess zelda: So you say you want to see Princess Zelda, eh? You probably heard about her in town and decided you had to meet her... Well... Go home! Get out of here! The Princess would never grant an audience to the likes of you!
+-2010 : meeting player near market entrance: Hi there! I'm Malon from Lon Lon Ranch! My dad went to deliver milk to the castle and hasn't returned...
+-2011 : entrusting weird egg to player: Take this Weird Egg! A Super Cucco will hatch overnight. Use it to wake up my dad!
+lon lon ranch epona's song lesson
+-2012 : singing at lon lon ranch corral: La la la... This is Epona's favorite song! My mother wrote it for her.
+-2013 : teaching epona's song to player: Try playing this song on your Ocarina! Epona will come to you whenever she hears it!
+
+MALON (ADULT ERA - INGO'S RANCH) (En_Ma2)
+working under ingo at ranch
+-2018 : working in stable under ingo's control: Ingo took over the ranch... If I don't do what he says, he will treat the horses poorly...
+-2019 : worrying about epona's safety: Please don't let Ingo take Epona away... She only trusts people who know her song!
+-201A : hoping for parent's return: I wish my dad would come back to the ranch...
+
+MALON (ADULT ERA - LON LON RANCH) (En_Ma3)
+ranch restored after ingo's defeat
+-201B : thanking player for restoring ranch: Ingo ran away! Thank you for bringing peace back to Lon Lon Ranch! My dad is back too!
+-201C : offering obstacle course horse race: Do you want to try the horse obstacle course? You can set a new time record!
+
+INGO (En_In)
+child era ranch work
+-201D : complaining about talon's laziness: Talon is always sleeping while I do all the hard work around this ranch!
+-201E : boasting about ranch ambitions: If I were in charge, this ranch would be the most famous in all of Hyrule!
+adult era ranch owner & horse race challenge
+-201F : bragging about gerudo leader appointing ranch leadership: Ganondorf gave me this ranch! I'm the boss now, not Talon!
+-2020 : charging fee to ride horses: You want to ride a horse? It will cost you 10 Rupees for a test ride!
+-2021 : explaining horse riding rules: You have 1 minute to ride around the corral. Press [A] to spur your horse!
+-2022 : accepting horse race wager: Think you're fast? Bet 50 Rupees against me in a horse race!
+-2023 : losing first race and offering epona as stake: What?! You beat me?! Double or nothing! If you win, you can keep the horse!
+-2024 : losing second race and locking player in ranch: No! This can't be! I won't let you leave with that horse! I'll lock the gate!
+-2025 : reacting as player jumps gate with epona: Incredible! You jumped over the gate! Curse you!
+post-defeat remorse
+-2026 : working obediently as stablehand again: I am sorry for what I did... I will work hard and obey Talon from now on...
+
+POE COLLECTOR (En_Gb)
+market guard house ghost shop
+-70F4 : ghost shop introduction & buying poe offer: Oh...you are quite an energetic young man. You're brave and handsome, too. Heh heh heh...your name is [Link], isn't it. Heh heh he...don't be surprised. I can read people's minds. If I looked as good as you, I could run a different kind of business...heh he heh... My shop is the only Ghost Shop in Hyrule. Because of the great Ganondorf, it is a fine time for a business like this...heh heh heh... Oh...I can only hope the world gets even worse! The ghosts, called Poes, are spirits of concentrated hatred that appear in the fields and graveyard. They hate the world! Young man, if you catch a Poe, I will pay a lot of money for it... Heh heh hee!
+-70F5 : checking ghost hunter card points: Hey, young man. What's happening today? If you have a Poe, I will buy it. Your card now has [!?] points. Come back again! Heh heh heh!
+-70F6 : purchasing normal poe for 10 rupees: Oh, you brought a Poe today! ........ Hmmm... This is a normal Poe. Here are your 10 Rupees. Take them. Heh heh.
+-70F7 : purchasing big poe for 50 rupees and 100 points: Oh, you brought a Poe today! Hmmmm! Very interesting! This is a Big Poe! I'll buy it for 50 Rupees. On top of that, I'll put 100 points on your card. If you earn 1,000 points, you'll be a happy man! Heh heh.
+-70F8 : awarding empty bottle upon reaching 1,000 points: Wait a minute! WOW! You have earned 1,000 points! Young man, you are a genuine Ghost Hunter! Is that what you expected me to say? Heh heh heh! Because of you, I have extra inventory of Big Poes, so this will be the last time I can buy a ghost. You're thinking about what I promised would happen when you earned 1,000 points. Heh heh. Don't worry, I didn't forget. Just take this.
